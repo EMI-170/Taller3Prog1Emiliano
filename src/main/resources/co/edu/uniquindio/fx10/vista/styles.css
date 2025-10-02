@@ -1,0 +1,43 @@
+
+
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: pink;
+}
+
+.label {
+    -fx-text-fill: #2c3e50;
+}
+
+.table-view {
+    -fx-background-color: pink;
+    -fx-background-radius: 10;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to bottom, white, #e6eaee);
+}
+
+.table-row-cell:filled:selected, .table-cell:filled:selected {
+    -fx-background-color: red;
+    -fx-text-fill: white;
+}
+
+.button {
+    -fx-background-radius: 5;
+}
+
+.button.primary {
+    -fx-background-color: pink;
+    -fx-text-fill: white;
+}
+
+.button.success {
+    -fx-background-color: pink;
+    -fx-text-fill: white;
+}
+
+.button.danger {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+}
